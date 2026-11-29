@@ -1,2 +1,6 @@
 # ShopEasy-QA-Project
- Manual + API + Automation QA Project for E-commerce App
+- Test-Plan.md
+- Test-Cases.xlsx
+- Bug-Reports.xlsx
+- Postman-Collection.json
+- Automation-Tests
